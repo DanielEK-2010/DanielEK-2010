@@ -3,14 +3,16 @@
 🇮🇩 Aspiring AI Engineer
 
 ### About Me
-- Interested in Machine Learning & Agentic AI
-- Exploring Deep Learning
-- Building projects and experimenting with AI
+- Currently learning Machine Learning
+- Exploring Artificial Intelligence and its applications
+- Building projects and experimenting with Python
+- Interested in understanding how intelligent systems work
 
 ### Interests
 - Machine Learning
-- Deep Learning
-- Agentic AI
+- Artificial Intelligence
+- Agentic AI (Future Learning Goal)
+- Deep Learning (Future Learning Goal)
 - Software Development
 
 ## 🚀 Featured Projects
